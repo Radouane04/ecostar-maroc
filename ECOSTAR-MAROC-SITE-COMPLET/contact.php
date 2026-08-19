@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
 
+$brevoConfig = require 'config.php';
+
+$brevoApiKey = $brevoConfig['brevo_api_key'];
 
 $config = [
     // Clé API Brevo (Paramètres > SMTP & API > API Keys sur brevo.com)
-    
-
     // Adresse qui reçoit les demandes de collecte
     'recipient_email' => 'ecostar.sarl.ma@gmail.com',
     'recipient_name'  => 'ECOSTAR MAROC',
@@ -85,7 +86,7 @@ curl_setopt_array($ch, [
     CURLOPT_POSTFIELDS     => json_encode($payload, JSON_UNESCAPED_UNICODE),
     CURLOPT_HTTPHEADER     => [
         'accept: application/json',
-        'api-key: ' . $config['brevo_api_key'],
+        'api-key: ' . $brevoApiKey,
         'content-type: application/json',
     ],
     CURLOPT_TIMEOUT => 15,

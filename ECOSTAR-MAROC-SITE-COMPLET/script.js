@@ -2,10 +2,6 @@ function safe(fn){
   try { fn(); } catch (err) { console.error('ECOSTAR script error:', err); }
 }
 
-// Fix: on RTL pages, mobile browsers can anchor the initial horizontal
-// scroll position to the right edge if there was any transient overflow
-// while web fonts were swapping in. This forces it back to 0 so the
-// page never needs a manual horizontal drag to look correct.
 safe(function () {
   const resetScrollX = () => { document.scrollingElement.scrollLeft = 0; };
   resetScrollX();
@@ -16,8 +12,7 @@ safe(function () {
   }
 });
 
-// Reveal-on-scroll: runs first and fails safe (if anything goes wrong,
-// content is shown immediately instead of staying invisible forever).
+// Reveal-on-scroll.
 safe(function () {
   const items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) {
@@ -35,8 +30,6 @@ safe(function () {
   items.forEach(el => observer.observe(el));
 });
 
-// Safety net: whatever happens above, guarantee everything is visible
-// after 2.5s at the latest (slow devices, JS errors, blocked scripts...).
 setTimeout(function () {
   document.querySelectorAll('.reveal:not(.visible)').forEach(el => el.classList.add('visible'));
 }, 2500);
@@ -82,10 +75,7 @@ safe(function () {
   dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
 });
 
-/* Each language (FR / AR / EN) now lives on its own fully static page
-   (index.html, ar.html, en.html). The language switcher in the header is a set of
-   plain links (see markup) - there is no more JS-driven in-page translation, so there
-   is no shared state (e.g. localStorage) that can get out of sync between pages. */
+
 
 safe(function () {
   const formStatus = document.getElementById('form-status');
@@ -112,4 +102,28 @@ safe(function () {
   const messages = messagesByLang[pageLang] || messagesByLang.fr;
   formStatus.textContent = messages[formResult] || messages.error;
   formStatus.className = 'form-status show ' + (formResult === 'success' ? 'success' : 'error');
+});
+
+// Animation séquentielle du processus quand la section entre dans l'écran.
+safe(function () {
+  const process = document.querySelector('.process-animated');
+  if (!process) return;
+
+  const activateProcess = () => process.classList.add('process-active');
+
+  if (!('IntersectionObserver' in window)) {
+    activateProcess();
+    return;
+  }
+
+  const processObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        activateProcess();
+        processObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: .22 });
+
+  processObserver.observe(process);
 });

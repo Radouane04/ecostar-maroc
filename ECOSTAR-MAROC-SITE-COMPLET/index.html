@@ -6,23 +6,23 @@
   <title>Collecte et recyclage des huiles usagées au Maroc | ECOSTAR</title>
   <meta name="description" content="ECOSTAR MAROC collecte, contrôle, stocke et valorise les huiles alimentaires usagées partout au Maroc. Service professionnel, traçable et certifié ISCC.">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://ecostarmaroc.com/">
-  <link rel="alternate" hreflang="fr" href="https://ecostarmaroc.com/">
-  <link rel="alternate" hreflang="ar" href="https://ecostarmaroc.com/ar.html">
-  <link rel="alternate" hreflang="en" href="https://ecostarmaroc.com/en.html">
-  <link rel="alternate" hreflang="x-default" href="https://ecostarmaroc.com/">
+  <link rel="canonical" href="https://www.ecostarmaroc.com/">
+  <link rel="alternate" hreflang="fr" href="https://www.ecostarmaroc.com/">
+  <link rel="alternate" hreflang="ar" href="https://www.ecostarmaroc.com/ar.html">
+  <link rel="alternate" hreflang="en" href="https://www.ecostarmaroc.com/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.ecostarmaroc.com/">
   <meta name="theme-color" content="#073f2b">
   <meta property="og:title" content="Collecte et recyclage des huiles usagées | ECOSTAR MAROC">
   <meta property="og:description" content="Collecte et valorisation certifiées des huiles alimentaires usagées partout au Maroc.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ecostarmaroc.com/">
+  <meta property="og:url" content="https://www.ecostarmaroc.com/">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="ar_MA">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="ECOSTAR MAROC">
-  <meta property="og:image" content="https://ecostarmaroc.com/assets/images/hero-huile-recyclee.png">
-  <link rel="icon" type="image/png" href="assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <meta property="og:image" content="https://www.ecostarmaroc.com/assets/images/hero-huile-recyclee.png">
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/favicon.png">
   <link rel="preload" href="assets/images/hero-huile-recyclee.png" as="image" type="image/webp">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
@@ -30,21 +30,110 @@
   {
     "@context":"https://schema.org",
     "@type":"LocalBusiness",
-    "@id":"https://ecostarmaroc.com/#organization",
+    "@id":"https://www.ecostarmaroc.com/#organization",
     "name":"ECOSTAR MAROC",
     "description":"Collecte et valorisation des huiles alimentaires usagées au Maroc.",
-    "url":"https://ecostarmaroc.com/",
+    "url":"https://www.ecostarmaroc.com/",
     "telephone":"+212539416649",
     "email":"ecostar.sarl.ma@gmail.com",
     "areaServed":"MA",
-    "logo":"https://ecostarmaroc.com/assets/images/logo-ecostar.png",
-    "image":"https://ecostarmaroc.com/assets/images/hero-huile-recyclee.png",
+    "logo":"https://www.ecostarmaroc.com/assets/images/logo-ecostar.png",
+    "image":"https://www.ecostarmaroc.com/assets/images/hero-huile-recyclee.png",
     "address":{"@type":"PostalAddress","streetAddress":"Lotissement El Hassania N°174, 1er étage, N°1","addressLocality":"Assilah","postalCode":"391","addressCountry":"MA"},
     "contactPoint":[{"@type":"ContactPoint","telephone":"+212539416649","contactType":"customer service"},{"@type":"ContactPoint","telephone":"+212661139470","contactType":"customer service"},{"@type":"ContactPoint","telephone":"+212661369135","contactType":"customer service"}],
     "sameAs":["https://www.facebook.com/ecostarmaroc/","https://www.instagram.com/ecostar.maroc/"]
   }
   </script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+  <style>
+    /* ===== Partenaires : carrousel horizontal infini ===== */
+    .partners-section{
+      overflow:hidden;
+      background:#fff;
+      border-top:1px solid rgba(7,63,43,.08);
+      border-bottom:1px solid rgba(7,63,43,.08);
+    }
+    .partners-section .partners-head{
+      text-align:center;
+      margin-bottom:30px;
+    }
+    .partners-section .partners-head .section-kicker{
+      margin-bottom:8px;
+    }
+    .partners-section .partners-head h2{
+      margin:0;
+    }
+    .partners-marquee{
+      position:relative;
+      overflow:hidden;
+      width:100%;
+      padding:8px 0 4px;
+      -webkit-mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+      mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+    }
+    .partners-track{
+      display:flex;
+      align-items:center;
+      width:max-content;
+      gap:24px;
+      animation:partners-scroll 28s linear infinite;
+      will-change:transform;
+    }
+    .partners-marquee:hover .partners-track{
+      animation-play-state:paused;
+    }
+    .partner-logo{
+      width:190px;
+      height:110px;
+      flex:0 0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:18px 22px;
+      background:#fff;
+      border:1px solid rgba(7,63,43,.10);
+      border-radius:18px;
+      box-shadow:0 8px 24px rgba(7,63,43,.06);
+    }
+    .partner-logo img{
+      display:block;
+      max-width:100%;
+      max-height:74px;
+      width:auto;
+      height:auto;
+      object-fit:contain;
+      filter:saturate(.96);
+      transition:transform .25s ease, filter .25s ease;
+    }
+    .partner-logo:hover img{
+      transform:scale(1.05);
+      filter:saturate(1.08);
+    }
+    @keyframes partners-scroll{
+      from{ transform:translateX(0); }
+      to{ transform:translateX(calc(-50% - 12px)); }
+    }
+    @media (max-width:768px){
+      .partners-track{ gap:16px; animation-duration:22s; }
+      .partner-logo{
+        width:150px;
+        height:92px;
+        padding:14px 18px;
+        border-radius:14px;
+      }
+      .partner-logo img{ max-height:60px; }
+    }
+    @media (prefers-reduced-motion:reduce){
+      .partners-marquee{
+        overflow-x:auto;
+        -webkit-mask-image:none;
+        mask-image:none;
+      }
+      .partners-track{ animation:none; }
+    }
+  </style>
+
 </head>
 <body id="top">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -61,11 +150,10 @@
       </button>
 
       <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
-        <a href="#entreprise">Entreprise</a>
-        <a href="#activites">Activités</a>
-        <a href="#processus">Processus</a>
-        <a href="#sensibilisation">Sensibilisation</a>
+        <a href="#entreprise">Qui sommes-nous</a>
+        <a href="#activites">Nos services</a>
         <a href="#cycle">Circuit</a>
+        <a href="#sensibilisation">Sensibilisation</a>
         <a href="#depots">Nos dépôts</a>
         <a href="#certifications">Certifications</a>
         <a class="nav-cta" href="#contact">Contact</a>
@@ -84,7 +172,7 @@
         <p class="hero-lead">ECOSTAR MAROC accompagne les professionnels dans la collecte, le contrôle, le stockage et la valorisation des huiles alimentaires usagées.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#contact">Demander une collecte</a>
-          <a class="btn btn-ghost" href="#activites">Découvrir nos activités</a>
+          <a class="btn btn-ghost" href="#activites">Découvrir nos services</a>
         </div>
         <div class="hero-points" aria-label="Points forts">
           <span>Couverture nationale</span><span>Traçabilité complète</span><span>Approche durable</span>
@@ -96,10 +184,11 @@
     <section class="section intro" id="entreprise">
       <div class="container split">
         <div class="reveal">
-          <p class="section-kicker">Notre entreprise</p>
+          <p class="section-kicker">Qui sommes-nous</p>
           <h2>Un partenaire marocain engagé dans la valorisation durable</h2>
           <p class="large">Fondée en 2011, ECOSTAR MAROC développe une organisation spécialisée dans la collecte et la valorisation des huiles alimentaires usagées, avec des moyens humains, matériels et logistiques adaptés.</p>
           <p>Notre mission est d’aider les établissements touristiques, restaurants, industries, collectivités et partenaires à transformer un résidu sensible en ressource utile, dans le respect de l’environnement et des bonnes pratiques professionnelles.</p>
+          <!-- Notre mission est d’aider les établissements touristiques, les restaurants, les industries agroalimentaires, les structures de restauration collective, les collectivités et nos partenaires à transformer un résidu sensible en une ressource utile, dans le respect de l’environnement et des bonnes pratiques professionnelles. -->
           <div class="feature-row">
             <div><strong>2011</strong><span>Année de création</span></div>
             <div><strong>Maroc</strong><span>Couverture nationale</span></div>
@@ -113,50 +202,61 @@
       </div>
     </section>
 
-    <section class="section section-dark" id="activites">
-      <div class="container">
-        <div class="section-head reveal">
-          <div><p class="section-kicker">Nos activités</p><h2>Une chaîne de valeur maîtrisée</h2></div>
-          <p>De l’enlèvement sur site à la préparation pour la valorisation, chaque étape est pensée pour assurer sécurité, qualité et traçabilité.</p>
-        </div>
 
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <img src="assets/images/flotte-ecostar.png" alt="Flotte de véhicules de collecte ECOSTAR MAROC" loading="lazy">
-            <div><span>01</span><h3>Collecte professionnelle</h3><p>Planification des enlèvements, moyens logistiques adaptés et prise en charge auprès des professionnels.</p></div>
-          </article>
-          <article class="service-card reveal">
-            <img src="assets/images/futs-ecostar.png" alt="Fûts bleus destinés à la collecte d'huiles usagées" loading="lazy">
-            <div><span>02</span><h3>Conditionnement sécurisé</h3><p>Mise à disposition et gestion de contenants adaptés pour limiter les risques de fuite et de contamination.</p></div>
-          </article>
-          <article class="service-card reveal">
-            <img src="assets/images/echantillons-ecostar.jpeg" alt="Échantillons d'huiles pour contrôle qualité" loading="lazy">
-            <div><span>03</span><h3>Contrôle et traçabilité</h3><p>Vérification visuelle, suivi des lots et organisation documentaire pour une meilleure maîtrise de la qualité.</p></div>
-          </article>
-          <article class="service-card reveal">
-            <img src="assets/images/cuves-logistique.jpeg" alt="Cuves industrielles et logistique de stockage" loading="lazy">
-            <div><span>04</span><h3>Stockage industriel</h3><p>Regroupement dans des installations dédiées avant traitement, préparation ou orientation vers les filières de valorisation.</p></div>
-          </article>
+
+    <section class="section section-dark services-simple" id="activites">
+      <div class="container services-showcase">
+        <div class="services-simple-content reveal">
+          <p class="section-kicker">Nos services</p>
+          <h2>Collecte et valorisation des huiles alimentaires usagées</h2>
+          <p class="services-description">ECOSTAR MAROC accompagne les professionnels dans la gestion responsable de leurs huiles alimentaires usagées. Notre activité couvre la mise à disposition de contenants adaptés, l’organisation de la collecte sur site, le transport sécurisé, le contrôle et la traçabilité des lots, ainsi que leur stockage avant orientation vers des filières de valorisation. Cette organisation permet de transformer un résidu de cuisine en une ressource utile, tout en favorisant une économie circulaire plus propre et plus durable.</p>
+          <a class="btn btn-primary services-cta" href="#processus">Voir notre méthode</a>
+        </div>
+        <figure class="services-visual reveal">
+          <img src="assets/images/nos-services-ecostar.png" alt="Transformation des huiles de cuisine usagées en ressource valorisée par ECOSTAR MAROC" loading="lazy">
+        </figure>
+      </div>
+    </section>
+     <!-- Partenaires -->
+    <section class="section partners-section" id="partenaires" aria-labelledby="partners-title">
+      <div class="container">
+        <div class="partners-head reveal">
+          <p class="section-kicker">Ils nous font confiance</p>
+          <h2 id="partners-title">Nos partenaires</h2>
+        </div>
+      </div>
+
+      <div class="partners-marquee" aria-label="Logos de nos partenaires">
+        <div class="partners-track">
+          <div class="partner-logo"><img src="assets/images/leader-food.jpg" alt="Logo Leader Food" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/fairmont-hotels-resorts.png" alt="Logo Fairmont Hotels & Resorts" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/sofitel-hotels-resorts.png" alt="Logo Sofitel Hotels & Resorts" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/little-mamma.png" alt="Logo Little Mamma" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/la-grillardiere.png" alt="Logo La Grillardière" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/burger-king.png" alt="Logo Burger King" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/kfc.jpg" alt="Logo KFC" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/mcdonalds.png" alt="Logo McDonald's" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/hotel essaadi logo.jpg" alt="hotel essaadi" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/images/soconarjiss logo.jpg" alt="soconarjiss" loading="lazy"></div>
+
+
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/leader-food.jpg" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/fairmont-hotels-resorts.png" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/sofitel-hotels-resorts.png" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/little-mamma.png" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/la-grillardiere.png" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/burger-king.png" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/kfc.jpg" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/mcdonalds.png" alt="" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/hotel essaadi logo.jpg" alt="hotel essaadi" loading="lazy"></div>
+          <div class="partner-logo" aria-hidden="true"><img src="assets/images/soconarjiss logo.jpg" alt="soconarjiss" loading="lazy"></div>
         </div>
       </div>
     </section>
 
-    <section class="section awareness" id="sensibilisation">
-      <div class="container">
-        <div class="section-head reveal"><div><p class="section-kicker">Sensibilisation</p><h2>Recycler l’huile usagée, c’est protéger notre avenir</h2></div><p>Un geste simple évite une pollution durable et transforme un déchet encombrant en ressource utile pour l’économie circulaire.</p></div>
-        <div class="awareness-layout">
-          <figure class="awareness-photo reveal"><img src="assets/images/collecte-restaurant.png" alt="Collecte responsable d’huile alimentaire usagée dans un restaurant" loading="lazy"><figcaption>Professionnels et particuliers : chaque litre correctement collecté compte.</figcaption></figure>
-          <div class="awareness-cards">
-            <article class="awareness-card reveal"><span>💧</span><div><h3>Préserver l’eau</h3><p>Ne versez jamais l’huile dans l’évier ou les toilettes : elle pollue l’eau et perturbe son traitement.</p></div></article>
-            <article class="awareness-card reveal"><span>🚫</span><div><h3>Éviter les canalisations bouchées</h3><p>En refroidissant, l’huile se fixe aux parois, provoque des bouchons et endommage les réseaux.</p></div></article>
-            <article class="awareness-card reveal"><span>♻️</span><div><h3>Créer une nouvelle ressource</h3><p>Une fois collectée et traitée, l’huile usagée peut rejoindre des filières de valorisation responsables.</p></div></article>
-          </div>
-        </div>
-        <div class="good-steps reveal"><div><p class="section-kicker">Les bons gestes</p><h3>Que faire de votre huile alimentaire usagée ?</h3></div><ol><li><b>1</b><span>Laissez l’huile refroidir.</span></li><li><b>2</b><span>Versez-la dans un récipient fermé.</span></li><li><b>3</b><span>Ne la mélangez pas avec d’autres déchets.</span></li><li><b>4</b><span>Contactez ECOSTAR MAROC pour organiser la collecte.</span></li></ol><a class="btn btn-primary" href="#contact">Agir maintenant</a></div>
-      </div>
-    </section>
 
-    <section class="section process" id="processus">
+
+    <section class="section process process-animated" id="processus">
       <div class="container">
         <div class="section-head compact reveal">
           <div><p class="section-kicker">Notre méthode</p><h2>Le processus de collecte</h2></div>
@@ -201,6 +301,21 @@
       </div>
     </section>
 
+    <section class="section awareness" id="sensibilisation">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="section-kicker">Sensibilisation</p><h2>Recycler l’huile usagée, c’est protéger notre avenir</h2></div><p>Un geste simple évite une pollution durable et transforme un déchet encombrant en ressource utile pour l’économie circulaire.</p></div>
+        <div class="awareness-layout">
+          <figure class="awareness-photo reveal"><img src="assets/images/collecte-restaurant.png" alt="Collecte responsable d’huile alimentaire usagée dans un restaurant" loading="lazy"><figcaption>Professionnels et particuliers : chaque litre correctement collecté compte.</figcaption></figure>
+          <div class="awareness-cards">
+            <article class="awareness-card reveal"><span>💧</span><div><h3>Préserver l’eau</h3><p>Ne versez jamais l’huile dans l’évier ou les toilettes : elle pollue l’eau et perturbe son traitement.</p></div></article>
+            <article class="awareness-card reveal"><span>🚫</span><div><h3>Éviter les canalisations bouchées</h3><p>En refroidissant, l’huile se fixe aux parois, provoque des bouchons et endommage les réseaux.</p></div></article>
+            <article class="awareness-card reveal"><span>♻️</span><div><h3>Créer une nouvelle ressource</h3><p>Une fois collectée et traitée, l’huile usagée peut rejoindre des filières de valorisation responsables.</p></div></article>
+          </div>
+        </div>
+        <div class="good-steps reveal"><div><p class="section-kicker">Les bons gestes</p><h3>Que faire de votre huile alimentaire usagée ?</h3></div><ol><li><b>1</b><span>Laissez l’huile refroidir.</span></li><li><b>2</b><span>Versez-la dans un récipient fermé.</span></li><li><b>3</b><span>Ne la mélangez pas avec d’autres déchets.</span></li><li><b>4</b><span>Contactez ECOSTAR MAROC pour organiser la collecte.</span></li></ol><a class="btn btn-primary" href="#contact">Agir maintenant</a></div>
+      </div>
+    </section>
+
     <section class="section depots" id="depots">
       <div class="container depots-grid">
         <div class="depots-content reveal">
@@ -208,7 +323,7 @@
           <h2>Voir nos dépôts au Maroc</h2>
           <p class="large">Notre réseau nous permet d’organiser la collecte des huiles alimentaires usagées dans les principales régions du Royaume.</p>
           <div class="city-list" aria-label="Villes couvertes">
-            <span>📍 Tanger</span><span>📍 Tétouan</span><span>📍 Assilah</span><span>📍 Rabat–Salé</span><span>📍 Casablanca</span><span>📍 Kénitra</span><span>📍 Fès–Meknès</span><span>📍 Nador–Oujda</span><span>📍 Marrakech</span><span>📍 Agadir</span><span>📍 Laâyoune</span><span>📍 Dakhla</span>
+            <span>📍 Tanger</span><span>📍 Tétouan</span><span>📍 Assilah</span><span>📍 Rabat</span><span>📍 Casablanca</span><span>📍 Meknès</span><span>📍 Nador–Berkane</span><span>📍 Marrakech</span><span>📍 Agadir</span><span>📍 Laâyoune</span><span>📍 Dakhla</span>
           </div>
           <a class="btn btn-primary" href="#contact">Organiser une collecte</a>
         </div>
@@ -306,21 +421,7 @@
       </div>
     </section>
 
-
-    <!-- <section class="section gallery" id="galerie">
-      <div class="container">
-        <div class="section-head reveal">
-          <div><p class="section-kicker">Sur le terrain</p><h2>Nos moyens et nos installations</h2></div>
-          <p>Une sélection de photos illustrant la collecte, le contrôle, le stockage et la logistique.</p>
-        </div>
-        <div class="gallery-grid">
-          <button class="gallery-item wide reveal" data-image="assets/images/flotte-ecostar.png" aria-label="Agrandir la photo de la flotte"><img src="assets/images/flotte-ecostar.png" alt="Flotte de collecte" loading="lazy"><span>Flotte de collecte</span></button>
-          <button class="gallery-item reveal" data-image="assets/images/futs-ecostar.png" aria-label="Agrandir la photo des fûts"><img src="assets/images/futs-ecostar.png" alt="Contenants de collecte" loading="lazy"><span>Contenants dédiés</span></button>
-          <button class="gallery-item tall reveal" data-image="assets/images/cuves-logistique.jpeg" aria-label="Agrandir la photo des cuves"><img src="assets/images/cuves-logistique.jpeg" alt="Cuves et logistique" loading="lazy"><span>Capacité de stockage</span></button>
-          <button class="gallery-item reveal" data-image="assets/images/echantillons-ecostar.jpeg" aria-label="Agrandir la photo des échantillons"><img src="assets/images/echantillons-ecostar.jpeg" alt="Échantillons et contrôle des huiles" loading="lazy"><span>Contrôle des lots</span></button>
-        </div>
-      </div>
-    </section> -->
+   
 
     <section class="section cta" id="contact">
   <div class="container contact-grid">
@@ -422,9 +523,11 @@
     <!-- Navigation -->
     <div class="footer-links">
       <strong>Navigation</strong>
-      <a href="#entreprise">Entreprise</a>
-      <a href="#activites">Activités</a>
+      <a href="#entreprise">Qui sommes-nous</a>
+      <a href="#activites">Nos services</a>
       <a href="#processus">Processus</a>
+      <a href="#cycle">Circuit</a>
+      <a href="#sensibilisation">Sensibilisation</a>
       <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
     </div>
@@ -466,6 +569,7 @@
     <button class="lightbox-close" aria-label="Fermer">×</button>
     <img src="" alt="Aperçu agrandi">
   </dialog>
+
 
   <script src="script.js"></script>
 </body>
